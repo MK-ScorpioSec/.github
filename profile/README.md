@@ -45,9 +45,9 @@ I operate a fully air-gapped, AI-native security platform powered by local LLMs,
 
 | Tool | Description | Status |
 |------|-------------|--------|
-| [pq-audit](https://github.com/mk-scorpiosec/pq-audit) | Post-Quantum Holistic Security Audit — 9 layers, NIST FIPS 203/204/205 | `active` |
-| mcp-scanner | MCP server security scanner — CVE check, auth audit, tool poisoning detection | `coming-soon` |
-| [research](https://github.com/mk-scorpiosec/research) | IaC security research — TerraGoat gap analysis, 187 undocumented findings | `active` |
+| [pq-audit](https://github.com/mk-scorpiosec/pq-audit) | Post-Quantum IaC scanner — 10 layers, BROKEN_NOW + SNDL risk tiers, NIST FIPS 203/204/205. Includes RAG-powered FP triage pipeline | `active` |
+| [mcp-scanner](https://github.com/mk-scorpiosec/mcp-scanner) | MCP server security scanner — 9 checks: CVE exposure, tool poisoning (Unicode/BiDi), SSRF, supply chain (MITRE T1195.002), OWASP LLM Top 10 | `active` |
+| [research](https://github.com/mk-scorpiosec/research) | IaC security research — TerraGoat gap analysis: 187 undocumented Trivy findings + crypto gaps pq-audit detected, missed by all standard scanners | `active` |
 
 ---
 
