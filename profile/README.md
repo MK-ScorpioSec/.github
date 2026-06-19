@@ -47,7 +47,7 @@ I operate a fully air-gapped, AI-native security platform powered by local LLMs,
 |------|-------------|--------|
 | [pq-audit](https://github.com/mk-scorpiosec/pq-audit) | Post-Quantum IaC scanner — 10 layers, BROKEN_NOW + SNDL risk tiers, NIST FIPS 203/204/205. Includes RAG-powered FP triage pipeline | `active` |
 | [mcp-scanner](https://github.com/mk-scorpiosec/mcp-scanner) | MCP server security scanner — 9 checks: CVE exposure, tool poisoning (Unicode/BiDi), SSRF, supply chain (MITRE T1195.002), OWASP LLM Top 10 | `active` |
-| [research](https://github.com/mk-scorpiosec/research) | IaC security research — TerraGoat gap analysis: 187 undocumented Trivy findings + crypto gaps pq-audit detected, missed by all standard scanners | `active` |
+| [research](https://github.com/mk-scorpiosec/research) | Security research case studies — **IaC:** TerraGoat gap analysis (187 undocumented Trivy findings, crypto gaps missed by standard scanners) · **AI Agents:** PentAGI autonomous pentesting agent analysis (73.7% threat rate, 274 intercepted LLM requests, CVSS 9.8 attack surface) | `active` |
 
 ---
 
@@ -71,7 +71,7 @@ I operate a fully air-gapped, AI-native security platform powered by local LLMs,
 ## Research Focus
 
 - **Post-Quantum Cryptography** — auditing PKI, TLS, and key exchange against NIST PQC standards before mandatory migration deadlines
-- **AI Attack Surface** — testing LLM integrations, MCP servers, and agentic pipelines for injection, exfiltration, and supply-chain vectors
+- **AI Attack Surface** — testing LLM integrations, MCP servers, and agentic pipelines for injection, exfiltration, and supply-chain vectors · autonomous AI agent security analysis (behavioral sandboxing, LLM traffic inspection, tool-call interception)
 - **IaC Security** — Terraform misconfiguration research, Checkov gap analysis, undocumented findings in community benchmark repos
 - **Autonomous Pentesting** — AI-driven recon, vulnerability correlation, and remediation pipelines that close the loop from finding to report
 
